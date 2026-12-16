@@ -1,0 +1,6 @@
+[
+  { "key": "beispiel-tool",  "root": "system/beispiel-tool" },
+  { "key": "nordlicht",      "root": "products/nordlicht" },
+  { "key": "kurzname",       "root": "products/langer-ordnername" },
+  { "key": "musterkunde",    "root": "clients/musterkunde" }
+]

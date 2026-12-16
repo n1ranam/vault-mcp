@@ -1,0 +1,9 @@
+node_modules/
+dist/
+
+# Secrets: Passphrase + Signing-Key. Nur .env.example gehoert ins Repo.
+.env
+.env.local
+
+# Projektzuordnung Schlüssel -> Ordner. Nur projects.example.json gehoert ins Repo.
+projects.json
